@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amani Bloom | Flower Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <div class="logo">Amani <span>Bloom</span> ♡</div>
+    <nav>
+      <a href="#home" data-i18n="navHome">⌂ Accueil</a>
+      <a href="#flowers" data-i18n="navFlowers">❀ Nos fleurs</a>
+      <a href="#bouquet" data-i18n="navBouquet">💐 Home Bouquet</a>
+      <a href="#about" data-i18n="navAbout">♡ À propos</a>
+      <a href="#contact" data-i18n="navContact">✉ Contact</a>
+    </nav>
+    <div class="sidebar-bottom">
+      <p data-i18n="choose">Choose your flowers ♡</p>
+      <button id="openCart" class="cart-button">
+        <span data-i18n="myCart">🛍 Mon panier</span>
+        (<span id="cartCount">0</span>)
+      </button>
+    </div>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="topbar">
+      <div>
+        <h2>Amani Bloom</h2>
+        <p data-i18n="tagline">Des fleurs pour chaque émotion ♡</p>
+      </div>
+      <div class="top-actions">
+        <select id="language" aria-label="Language">
+          <option value="fr">Français</option>
+          <option value="ar">العربية</option>
+          <option value="en">English</option>
+        </select>
+        <button id="openCartTop" class="cart-top">
+          🛒 <span id="cartCountTop">0</span>
+        </button>
+      </div>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <span class="small-heading" data-i18n="welcome">WELCOME TO AMANI BLOOM</span>
+        <h1 data-i18n="heroTitle">Flowers make<br>everything better ♡</h1>
+        <p data-i18n="heroText">
+          Découvrez notre collection de fleurs et créez
+          votre propre bouquet selon vos envies.
+        </p>
+        <a href="#flowers" class="main-button" data-i18n="discover">
+          Découvrir nos fleurs
+        </a>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/amani-flowers.png" alt="Bouquet rose et mauve">
+      </div>
+    </section>
+
+    <section id="flowers" class="section">
+      <div class="section-heading">
+        <span data-i18n="collection">OUR COLLECTION</span>
+        <h2 data-i18n="ourFlowers">Nos fleurs</h2>
+        <p data-i18n="chooseFlowers">Choisissez vos fleurs préférées ♡</p>
+      </div>
+      <div id="flowerGrid" class="flower-grid"></div>
+    </section>
+
+    <section id="bouquet" class="section bouquet-section">
+      <div class="section-heading">
+        <span data-i18n="createBouquet">CREATE YOUR OWN BOUQUET</span>
+        <h2 data-i18n="homeBouquet">Home Bouquet 💐</h2>
+        <p data-i18n="bouquetDescription">
+          Composez votre bouquet en choisissant les fleurs et les quantités.
+        </p>
+      </div>
+
+      <div class="discount-banner">
+        ♡ <span data-i18n="goodNews">Bonne nouvelle !</span>
+        <strong data-i18n="discount">10% de réduction</strong>
+        <span data-i18n="discountCondition">à partir de 10 fleurs dans votre bouquet.</span>
+      </div>
+
+      <div class="builder-layout">
+        <div id="builderList" class="builder-list"></div>
+
+        <div class="bouquet-summary">
+          <h3 data-i18n="composition">Votre composition ♡</h3>
+          <div class="summary-row">
+            <span data-i18n="flowerCount">Nombre de fleurs</span>
+            <strong id="bouquetQty">0</strong>
+          </div>
+          <div class="summary-row">
+            <span data-i18n="subtotal">Sous-total</span>
+            <strong id="bouquetSubtotal">0 DA</strong>
+          </div>
+          <div class="summary-row">
+            <span data-i18n="reduction">Réduction</span>
+            <strong id="bouquetDiscount">0 DA</strong>
+          </div>
+          <div class="summary-total">
+            <span data-i18n="total">Total</span>
+            <strong id="bouquetTotal">0 DA</strong>
+          </div>
+          <p id="discountMessage"></p>
+          <button id="addBouquet" class="main-button" disabled data-i18n="addBouquet">
+            Ajouter mon bouquet au panier
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="about-photo">
+        <img src="assets/bouquet2.webp" alt="Bouquet de fleurs">
+      </div>
+      <div class="about-text">
+        <span data-i18n="aboutUs">ABOUT US</span>
+        <h2 data-i18n="aboutTitle">À propos de Amani Bloom ♡</h2>
+        <p data-i18n="aboutText1">
+          Bienvenue chez Amani Bloom, un espace dédié à la beauté
+          des fleurs et aux petites attentions.
+        </p>
+        <p data-i18n="aboutText2">
+          Je suis Zineb Amani Bouchekout, étudiante en
+          Master 2 Réseaux et Télécommunications.
+          Passionnée par les fleurs et les couleurs douces,
+          j'ai créé ce petit projet pour partager ma passion.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="section-heading">
+        <span data-i18n="letsTalk">LET'S TALK</span>
+        <h2 data-i18n="contactTitle">Contactez-nous</h2>
+        <p data-i18n="contactText">Nous serons ravis de vous répondre ♡</p>
+      </div>
+      <div class="contact-info">
+        <p><span data-i18n="email">✉ Email :</span>
+          <a href="mailto:bouchekoutzinebamani@gmail.com">
+            bouchekoutzinebamani@gmail.com
+          </a>
+        </p>
+        <p><span data-i18n="phone">☎ Téléphone :</span>
+          <a href="tel:+21356688288">056688288</a>
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <h3>Amani Bloom ♡</h3>
+      <p data-i18n="footerText">Flowers are always a good idea.</p>
+      <p data-i18n="createdBy">Créé par Zineb Amani Bouchekout ♡</p>
+    </footer>
+
+  </main>
+
+  <!-- PANIER -->
+  <div id="cartModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close-btn" data-close="cartModal">×</button>
+      <h2 data-i18n="myCartTitle">Mon panier 🛍</h2>
+      <div id="cartItems"></div>
+      <div class="modal-total">
+        <span data-i18n="total">Total</span> :
+        <strong id="cartTotal">0 DA</strong>
+      </div>
+      <button id="checkoutBtn" class="main-button" data-i18n="checkout">
+        Continuer vers la facture
+      </button>
+    </div>
+  </div>
+
+  <!-- FORMULAIRE -->
+  <div id="invoiceModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close-btn" data-close="invoiceModal">×</button>
+      <h2 data-i18n="deliveryInfo">Informations de livraison ♡</h2>
+
+      <form id="orderForm">
+        <label data-i18n="fullName">Nom complet</label>
+        <input id="customerName" type="text" required>
+
+        <label data-i18n="customerPhone">Numéro de téléphone</label>
+        <input id="customerPhone" type="tel" required>
+
+        <label data-i18n="deliveryDate">Date de livraison</label>
+        <input id="deliveryDate" type="date" required>
+
+        <label data-i18n="chooseCard">Choisissez votre carte ♡</label>
+        <select id="cardType" required>
+          <option value="classic" data-i18n="classicCard">Carte classique</option>
+          <option value="romantic" data-i18n="romanticCard">Carte romantique</option>
+          <option value="birthday" data-i18n="birthdayCard">Carte anniversaire</option>
+          <option value="elegant" data-i18n="elegantCard">Carte élégante</option>
+          <option value="custom" data-i18n="customCard">Carte personnalisée</option>
+        </select>
+
+        <label data-i18n="personalMessage">Votre message personnalisé ♡</label>
+        <textarea id="customerMessage" data-i18n-placeholder="messagePlaceholder"
+          placeholder="Écrivez votre petit message ici..."></textarea>
+
+        <div id="invoicePreview" class="invoice-preview"></div>
+
+        <button type="submit" class="main-button" data-i18n="generateInvoice">
+          Générer ma facture
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- FACTURE FINALE -->
+  <div id="finalInvoiceModal" class="modal" aria-hidden="true">
+    <div class="modal-content invoice-paper">
+      <button class="close-btn" data-close="finalInvoiceModal">×</button>
+      <div id="finalInvoice"></div>
+      <button id="printInvoice" class="main-button" data-i18n="printInvoice">
+        Imprimer la facture
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
